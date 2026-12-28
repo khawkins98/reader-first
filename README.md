@@ -158,23 +158,24 @@ If the skill remains available, check for another copy in the other scope.
 
 With Node.js 22.20 or later, run the
 [Skills CLI](https://github.com/vercel-labs/skills#install-a-skill) from your target
-repository. It prompts for your agent and installs into that project by default.
-Add `-g` for personal scope. Install either skill or run both commands:
+repository. The CLI can detect your agent or prompt you to choose one.
+Use `-p` for project scope or `-g` for personal scope. Install either skill or
+run both commands:
 
 ```sh
-npx skills@1.9.0 add khawkins98/reader-first --skill documentation-refactoring
-npx skills@1.9.0 add khawkins98/reader-first --skill contribution-conventions
+npx skills@1.12.2 add khawkins98/reader-first --skill documentation-refactoring
+npx skills@1.12.2 add khawkins98/reader-first --skill contribution-conventions
 ```
 
 To use a local Reader First checkout, replace `khawkins98/reader-first` with its
 path. Verify discovery and invoke the skill as above. For installations from a
-supported, tracked remote source, `npx skills@1.9.0 check` checks for updates and
-`npx skills@1.9.0 update documentation-refactoring` updates that skill. These
+supported, tracked remote source, `npx skills@1.12.2 check` checks for updates and
+`npx skills@1.12.2 update documentation-refactoring` updates that skill. These
 commands do not update installations added from a local checkout: review and
 update that checkout, back up local edits in the installed copy, then repeat the
 same `add` command.
 
-Use `npx skills@1.9.0 remove documentation-refactoring` to remove that skill.
+Use `npx skills@1.12.2 remove documentation-refactoring` to remove that skill.
 Substitute `contribution-conventions` for the other skill. Match the original
 project or personal scope; check each command's `--help` for scope options and
 review its selection before changing installed skills.
@@ -182,7 +183,7 @@ review its selection before changing installed skills.
 To try once without installing the skill into your project:
 
 ```sh
-npx skills@1.9.0 use khawkins98/reader-first@documentation-refactoring
+npx skills@1.12.2 use khawkins98/reader-first@documentation-refactoring
 ```
 
 This prepares temporary skill files and prints a prompt for a local agent. See
